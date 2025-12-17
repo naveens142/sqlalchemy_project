@@ -1,0 +1,9 @@
+from fastapi import FastAPI
+from starlette.middleware.gzip import GZipMiddleware
+
+app = FastAPI()
+
+app.add.middleware(
+    GZipMiddleware,
+    minimum_size = 1000
+)
